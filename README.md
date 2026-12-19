@@ -8,7 +8,8 @@ Which spending categories (Ausgabengruppen) contributed most to Swiss inflation 
 
 - Source: Federal Statistical Office (BFS), Landesindex der Konsumentenpreise (LIK / CPI), detailed results since 1982, basket structure 2025, base December 2025 = 100.
 - Dataset page: https://statistik.admin.ch/en/asset/37071037
-- Terms of use: free use, attribution required (BFS terms of use: https://www.bfs.admin.ch/en/terms-of-use).
+- Terms of use: BFS data may be used freely, including commercially, if the source is given (OPEN BY: author, title, link to the dataset): https://www.bfs.admin.ch/de/nutzungsbedingungen
+- Attribution: Federal Statistical Office (BFS), "Landesindex der Konsumentenpreise (LIK), detailed results since 1982, basket structure 2025", https://statistik.admin.ch/en/asset/37071037, downloaded December 2026.
 - Used sheets: `INDEX_m` (monthly index), `CONTR_m` (monthly contributions), `Weights` (basket weights).
 - The original Excel file is included as a snapshot (`su-e-05.02.66.xlsx`, downloaded in December 2026, data up to November 2026). BFS updates the file monthly, so the current version on the dataset page may differ.
 
