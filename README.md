@@ -17,9 +17,10 @@ Which spending categories (Ausgabengruppen) contributed most to Swiss inflation 
 
 - Python (pandas) reads the Excel file, reshapes it from wide to long format and writes four tables to SQLite: `category`, `cpi_index`, `cpi_contribution`, `cpi_weight`.
 - BFS marks missing values as `...`; they are stored as `NULL`.
-- Five SQL queries with window functions (`SUM() OVER`, `RANK() OVER`, `LAG() OVER`, `FIRST_VALUE() OVER`) and joins over three tables.
+- Six SQL queries with window functions (`SUM() OVER`, `RANK() OVER`, `LAG() OVER`, `FIRST_VALUE() OVER`) and joins over three tables.
 - Three charts with matplotlib.
 - To reproduce: open the notebook in Google Colab, upload `su-e-05.02.66.xlsx` to the file panel and run all cells.
+- Query numbering in the notebook starts at 2: query 1 is the row-count check inside the setup cell.
 
 ## Key findings
 
